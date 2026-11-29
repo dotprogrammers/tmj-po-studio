@@ -4,3 +4,26 @@ out/
 *.log
 .DS_Store
 preview/
+# --- secrets: never commit (added after wfx-loot incident cleanup) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.ppk
+key.properties
+*.pem
+*.key
+!storage/oauth-public.key
+storage/oauth-private.key
+db-backups/
+openclaw.json
+cookies.txt
+tokens.json
+api_tokens.json
+admin-token.txt
+.ci-*.sh
