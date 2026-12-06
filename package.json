@@ -16,7 +16,7 @@
     "electron-builder": "^24.13.3"
   },
   "dependencies": {
-    "adm-zip": "^0.5.14",
+    "adm-zip": "^0.6.1",
     "pdfjs-dist": "3.11.174"
   },
   "build": {
